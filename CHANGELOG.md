@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.10.3 - 2026-12-02
+
+- Update libz-sys to 1.1.33 for RUSTSEC-2026-0544 (CVE-2026-85091).
+- Link to the zdm package on PyPI from the README.
+
 ## 0.10.2 - 2026-11-11
 
 - Recognize literal boolean `eager_defaults` mapper metadata, trusted string-choice `Literal` annotations and nullable scalar relationship targets in audited SQLAlchemy declarations.
