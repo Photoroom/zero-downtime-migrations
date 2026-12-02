@@ -209,6 +209,8 @@ its existing `SeparateDatabaseAndState` checks, without replaying model history.
 
 > **Breaking change:** the `zero-downtime-migrations` command alias has been removed. Use `zdm`. (`alias zero-downtime-migrations=zdm` in your shell is a one-line workaround if you depended on the old name.)
 
+The [zdm package is available on PyPI](https://pypi.org/project/zdm/).
+
 ```bash
 # Install via pip
 pip install zdm
